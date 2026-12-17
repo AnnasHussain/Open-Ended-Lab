@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Trophy Icon centered for Adaptive Icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81,35.1h-5.4c0,-5.9 -4.8,-10.8 -10.8,-10.8H43.2c-6,0 -10.8,4.9 -10.8,10.8H27c-3,0 -5.4,2.4 -5.4,5.4v5.4c0,8.7 6.2,16 14.4,17.9c2.4,5.2 7.3,9.1 12.6,9.1v8.1H37.8v5.4h32.4v-5.4H59.4v-8.1c5.3,0 10.2,-3.9 12.6,-9.1c8.2,-1.8 14.4,-9.2 14.4,-17.9v-5.4C86.4,37.5 84,35.1 81,35.1z M27,45.9v-5.4h5.4v5.4H27z M81,45.9h-5.4v-5.4H81V45.9z" />
+
+    <path
+        android:fillColor="@color/primary_navy"
+        android:pathData="M54,29.7c-3.6,0 -6.5,2.9 -6.5,6.5h2.2c0,-2.4 1.9,-4.3 4.3,-4.3s4.3,1.9 4.3,4.3c0,4.3 -6.5,4.1 -6.5,10.8h2.2c0,-5 6.5,-5.4 6.5,-10.8C60.5,32.6 57.6,29.7 54,29.7z M52.9,49.7h2.2v2.2h-2.2V49.7z" />
+</vector>

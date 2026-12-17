@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_navy">#172554</color>
+    <color name="secondary_blue">#2563EB</color>
+    <color name="accent_purple">#7C3AED</color>
+    <color name="light_background">#F5F7FF</color>
+    <color name="white_cards">#FFFFFF</color>
+    <color name="primary_text">#172033</color>
+    <color name="secondary_text">#64748B</color>
+    <color name="success_green">#16A34A</color>
+    <color name="error_red">#DC2626</color>
+    <color name="border_color">#E2E8F0</color>
+    <color name="timer_bg">#FEE2E2</color>
+    <color name="timer_stroke">#FECACA</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey">#F5F5F5</color>
+    <color name="dark_grey">#333333</color>
+
+    <!-- Legacy support / mappings -->
+    <color name="colorPrimary">#172554</color>
+    <color name="colorPrimaryDark">#0F172A</color>
+    <color name="colorAccent">#2563EB</color>
+    <color name="blue_primary">#2563EB</color>
+    <color name="blue_light">#DBEAFE</color>
+    <color name="blue_dark">#1E40AF</color>
+    <color name="red_error">#DC2626</color>
+    <color name="green_success">#16A34A</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="dark_background">#0F172A</color>
+    <color name="dark_surface">#1E293B</color>
+    <color name="dark_text_primary">#F8FAFC</color>
+    <color name="dark_text_secondary">#94A3B8</color>
+</resources>
